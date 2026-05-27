@@ -1,0 +1,20 @@
+{
+  "name": "mealprep",
+  "version": "0.1.0",
+  "description": "Weekly meal planning app with smart grocery lists",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "jest --passWithNoTests"
+  },
+  "dependencies": {
+    "uuid": "9.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.0",
+    "@types/uuid": "9.0.8",
+    "typescript": "5.4.5",
+    "ts-node": "10.9.2"
+  }
+}
